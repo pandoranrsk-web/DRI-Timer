@@ -1,0 +1,22 @@
+/.gradle/
+/.kotlin/
+/.idea/
+*.iml
+/local.properties
+/build/
+/app/build/
+/captures/
+/.externalNativeBuild/
+/.cxx/
+.DS_Store
+
+# Local signing material and machine-specific configuration
+*.jks
+*.keystore
+*.p12
+.env
+.env.*
+
+# Tool working files
+/.aistudio/
+/metadata.json
